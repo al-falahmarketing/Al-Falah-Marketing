@@ -1,0 +1,7 @@
+# Al-Falah Marketing
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /preview/
+Disallow: /go/
+Sitemap: https://al-falahmarketing.com/sitemap.xml

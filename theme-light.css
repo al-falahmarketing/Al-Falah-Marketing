@@ -1,0 +1,18 @@
+/* Al-Falah — Light theme overrides */
+.theme-toggle-btn { display:inline-flex; align-items:center; justify-content:center; width:40px; height:40px; min-width:40px; min-height:40px; border-radius:10px; border:1px solid rgba(255,255,255,.1); background:rgba(19,23,31,.9); color:#94a3b8; cursor:pointer; transition:color .2s,background .2s,border-color .2s; flex-shrink:0; }
+.theme-toggle-btn:hover { color:#55D799; border-color:rgba(13,147,115,.4); }
+html[data-theme="light"] .theme-toggle-btn { background:#fff; border-color:#e2e8f0; color:#475569; }
+html[data-theme="light"] body { background-color:#f8fafc !important; color:#0f172a !important; }
+html[data-theme="light"] .bg-dark-950,html[data-theme="light"] .bg-dark-900,html[data-theme="light"] .bg-dark-900\/50 { background-color:#f1f5f9 !important; }
+html[data-theme="light"] .bg-dark-800,html[data-theme="light"] .bg-dark-700 { background-color:#fff !important; }
+html[data-theme="light"] .border-dark-600,html[data-theme="light"] .border-dark-500 { border-color:#e2e8f0 !important; }
+html[data-theme="light"] .text-white { color:#0f172a !important; }
+html[data-theme="light"] .text-slate-300,html[data-theme="light"] .text-slate-400 { color:#475569 !important; }
+html[data-theme="light"] .text-slate-500 { color:#64748b !important; }
+html[data-theme="light"] .glass { background:rgba(255,255,255,.85) !important; border-color:rgba(15,23,42,.08) !important; backdrop-filter:blur(12px); }
+html[data-theme="light"] header,html[data-theme="light"] .sticky { background-color:rgba(248,250,252,.92) !important; }
+html[data-theme="light"] footer { background-color:#f1f5f9 !important; border-color:#e2e8f0 !important; }
+html[data-theme="light"] input,html[data-theme="light"] textarea,html[data-theme="light"] select { background-color:#fff !important; border-color:#e2e8f0 !important; color:#0f172a !important; }
+html[data-theme="light"] input::placeholder,html[data-theme="light"] textarea::placeholder { color:#94a3b8 !important; }
+html[data-theme="light"] .gradient-text { background:linear-gradient(135deg,#0D9373,#059669); -webkit-background-clip:text; background-clip:text; color:transparent !important; }
+html[data-theme="light"] #cookie-banner { background:rgba(255,255,255,.96) !important; border-color:#e2e8f0 !important; }
